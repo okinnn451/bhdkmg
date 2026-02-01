@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday 💖</title>
+
+<style>
+body {
+    margin: 0;
+    height: 100vh;
+    background: linear-gradient(135deg, #ff9a9e, #c77dff, #ffd6e0);
+    font-family: 'Comic Sans MS', cursive;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    color: white;
+}
+
+.container {
+    text-align: center;
+    padding: 20px;
+    animation: fadeIn 2s;
+}
+
+h1 {
+    font-size: 2.3em;
+    animation: bounce 2s infinite;
+    color: aqua;
+}
+
+#typing {
+    font-size: 1.2em;
+    margin-top: 15px;
+    min-height: 60px;
+    text-shadow: 0 0 15px #c77dff;
+    color: aqua;
+    font-style: italic;
+}
+
+/* 🎀 CUTE CAKE 🎀 */
+.cute-cake {
+    position: relative;
+    top: 90px;
+    width: 200px;
+    height: 110px;
+    margin: 35px auto;
+    background: #ffb3c6;
+    border-radius: 0 0 30px 30px;
+    box-shadow: 0 12px 25px rgba(0,0,0,0.25);
+}
+
+.cute-cake::before {
+    content: "";
+    position: absolute;
+    top: -35px;
+    width: 200px;
+    height: 35px;
+    background: #ffd6e0;
+    border-radius: 20px 20px 0 0;
+    right: 1px;
+}
+
+.icing {
+    position: absolute;
+    top: 0;
+    width: 100%;
+    height: 26px;
+    border-radius: 20px;
+}
+
+.icing::before {
+    content: "✨ 🍓 ✨ 🍬 ✨";
+    position: absolute;
+    width: 100%;
+    text-align: center;
+    font-size: 14px;
+    top: -25px;
+    right: 1px;
+}
+
+/* face */
+.face {
+    position: absolute;
+    width: 100%;
+    height: 60px;
+    top: 35px;
+}
+
+.eye {
+    position: absolute;
+    width: 10px;
+    height: 10px;
+    background: #5a2a27;
+    border-radius: 50%;
+    top: 10px;
+}
+
+.eye.left { left: 70px; }
+.eye.right { right: 70px; }
+
+.mouth {
+    position: absolute;
+    width: 20px;
+    height: 10px;
+    border-bottom: 4px solid #5a2a27;
+    border-radius: 0 0 20px 20px;
+    top: 25px;
+    left: 90px;
+}
+
+.blush {
+    position: absolute;
+    width: 14px;
+    height: 8px;
+    background: #ff8fab;
+    border-radius: 50%;
+    top: 22px;
+}
+
+.blush.left { left: 50px; }
+.blush.right { right: 50px; }
+
+/* candles */
+.candle {
+    position: absolute;
+    width: 10px;
+    height: 35px;
+    background: white;
+    top: -70px;
+    border-radius: 6px;
+}
+
+.c1 { left: 75px; }
+.c2 { left: 95px; }
+.c3 { left: 115px; }
+
+.flame {
+    position: absolute;
+    top: -31px;
+    width: 9px;
+    height: 25px;
+    background: radial-gradient(circle, #fff176, orange, red);
+    border-radius: 70%;
+    animation: flicker 0.25s infinite alternate;
+}
+
+/* music hint */
+#music-hint {
+    margin-top: 100px;
+    font-size: 12px;
+    background: rgba(0,0,0,0.5);
+    padding: 8px 15px;
+    border-radius: 9px;
+    cursor: pointer;
+    width: 10%;
+    height: 10%;
+    animation: pulse 1s infinite alternate;
+}
+
+/* hearts */
+.heart {
+    position: absolute;
+    bottom: -20px;
+    font-size: 22px;
+    animation: floatUp 6s linear infinite;
+}
+
+/* confetti */
+.confetti {
+    position: absolute;
+    top: -10px;
+    width: 10px;
+    height: 10px;
+    animation: fall 4s linear infinite;
+}
+
+/* animations */
+@keyframes bounce {
+    0%,100% { transform: translateY(0); }
+    50% { transform: translateY(-15px); }
+}
+
+@keyframes flicker {
+    from { transform: scale(1); }
+    to { transform: scale(1.3); }
+}
+
+@keyframes floatUp {
+    from { transform: translateY(0); opacity: 1; }
+    to { transform: translateY(-700px); opacity: 0; }
+}
+
+@keyframes fall {
+    from { transform: translateY(0) rotate(0); }
+    to { transform: translateY(800px) rotate(360deg); }
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes pulse {
+    from { transform: scale(1); }
+    to { transform: scale(1.1); }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    <h1>🎉 Happy Birthday, <span style="color:aquamarine;">O JIN Kmg bek sloy</span> 🎉</h1>
+
+    <div id="typing"></div>
+
+    <div class="cute-cake">
+        <div class="icing"></div>
+
+        <div class="face">
+            <span class="eye left"></span>
+            <span class="eye right"></span>
+            <span class="mouth"></span>
+            <span class="blush left"></span>
+            <span class="blush right"></span>
+        </div>
+
+        <div class="candle c1"><div class="flame"></div></div>
+        <div class="candle c2"><div class="flame"></div></div>
+        <div class="candle c3"><div class="flame"></div></div>
+    </div>
+
+    <div id="music-hint">🎵 Tap anywhere to play music 🎵</div>
+</div>
+
+<audio id="music" loop>
+    <source src="birthday.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+// typing effect
+const text = "May your day be filled with love, smiles, laughter, and all the happiness you deserve 💖🎂✨.Oh wait don't forget to miss me a lot.Haha just kidding.";
+let index = 0;
+const typingEl = document.getElementById("typing");
+typingEl.innerHTML = "";
+
+function typeText() {
+    if (index < text.length) {
+        typingEl.innerHTML += text.charAt(index++);
+        setTimeout(typeText, 60);
+    }
+}
+typeText();
+
+// hearts
+setInterval(() => {
+    const heart = document.createElement("div");
+    heart.className = "heart";
+    heart.innerHTML = "🎈";
+    heart.style.left = Math.random() * 100 + "vw";
+    heart.style.animationDuration = (4 + Math.random() * 3) + "s";
+    document.body.appendChild(heart);
+    setTimeout(() => heart.remove(), 7000);
+}, 500);
+
+// confetti
+setInterval(() => {
+    const confetti = document.createElement("div");
+    confetti.className = "confetti";
+    confetti.style.left = Math.random() * 100 + "vw";
+    confetti.style.backgroundColor =
+        ["#ff4d6d", "#ffd6e0", "#ffc75f", "#c77dff"][Math.floor(Math.random()*4)];
+    document.body.appendChild(confetti);
+    setTimeout(() => confetti.remove(), 4000);
+}, 200);
+
+// music (plays after user click)
+const music = document.getElementById("music");
+
+function enableSound() {
+    music.volume = 0.8;
+    music.play();
+
+    const hint = document.getElementById("music-hint");
+    if (hint) hint.style.display = "none";
+
+    document.removeEventListener("click", enableSound);
+    document.removeEventListener("touchstart", enableSound);
+}
+
+document.addEventListener("click", enableSound);
+document.addEventListener("touchstart", enableSound);
+</script>
+
+</body>
+</html>
